@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SmartBot — CodeAlpha Task 4</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Website Header -->
+  <header>
+    <h1>🌐 CodeAlpha SmartBot</h1>
+    <p>AI-Powered Chatbot — Cloud Computing Internship Task 4</p>
+  </header>
+
+  <!-- Website Content -->
+  <main>
+    <h2>Welcome!</h2>
+    <p>This chatbot uses retrieval-based and generative AI models.</p>
+    <p>Try asking about pricing, features, or anything else!</p>
+  </main>
+
+  <!-- Chatbot Widget -->
+  <div id="chat-widget">
+    <div id="chat-header">
+      🤖 SmartBot AI
+      <span id="status">● Online</span>
+    </div>
+
+    <div id="chat-messages" role="log"></div>
+
+    <div id="source-bar">💡 Try: Hello · Pricing · Features · Support</div>
+
+    <!-- Quick Reply Buttons (Instant Responses) -->
+    <div id="quick-btns">
+      <button onclick="sendQuick('Hello')">👋 Hello</button>
+      <button onclick="sendQuick('What are your prices?')">💰 Pricing</button>
+      <button onclick="sendQuick('What features do you offer?')">🛠 Features</button>
+      <button onclick="sendQuick('Contact support')">📞 Support</button>
+      <button onclick="sendQuick('Tell me about yourself')">ℹ️ About</button>
+    </div>
+
+    <div id="chat-input-row">
+      <input type="text" id="userInput" placeholder="Type your message..." autocomplete="off"/>
+      <button id="sendBtn" onclick="sendMessage()">Send ➤</button>
+    </div>
+
+    <div id="chat-footer">Powered by Claude AI · CodeAlpha Task 4</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
